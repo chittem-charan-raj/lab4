@@ -1,6 +1,6 @@
 # Lab 4 — Hand-Written vs. AI-Generated Code: A Head-to-Head Comparison
 
-A follow-up to [lab3](https://github.com/YOUR_USERNAME/lab3):
+A follow-up to [lab3]([https://github.com/chittem-charan-raj/lab3]):
 the same set of ML preprocessing/distance/statistics/clustering functions,
 reimplemented with the help of an AI coding assistant (Claude, Anthropic),
 then rigorously compared against the original hand-written version using

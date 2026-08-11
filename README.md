@@ -1,6 +1,7 @@
 # Lab 4 — Hand-Written vs. AI-Generated Code: A Head-to-Head Comparison
 
-A follow-up to [lab3]([https://github.com/chittem-charan-raj/lab3]):
+A follow-up to [lab3]((https://github.com/chittem-charan-raj/lab3
+)):
 the same set of ML preprocessing/distance/statistics/clustering functions,
 reimplemented with the help of an AI coding assistant (Claude, Anthropic),
 then rigorously compared against the original hand-written version using
@@ -15,7 +16,7 @@ against each other.
 
 | File | What it does |
 |---|---|
-| `lab3_own.py` | The original hand-written functions (copied from [lab3-from-scratch-ml](https://github.com/YOUR_USERNAME/lab3-from-scratch-ml) for direct comparison) — loop-based |
+| `lab3_own.py` | The original hand-written functions (copied from [lab3-from-scratch-ml](https://github.com/chittem-charan-raj/lab3) for direct comparison) — loop-based |
 | `lab4_ai_generated.py` | The same functions, regenerated with Claude's help — vectorized using NumPy broadcasting instead of Python loops |
 | `test_lab3_lab4.py` | 27 unit tests covering both versions: correctness vs. NumPy/SciPy, and K-Means correctness on synthetic data |
 | `compare_kmeans_performance.py` | Benchmarks both K-Means implementations for speed and clustering quality across 4 dataset sizes |
